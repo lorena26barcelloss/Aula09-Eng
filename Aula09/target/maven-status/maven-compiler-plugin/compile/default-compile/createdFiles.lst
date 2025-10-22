@@ -1,0 +1,5 @@
+br\padroes\strategy\Aritmetica.class
+com\aula09\strategy\Disciplina.class
+br\padroes\strategy\MediaStrategy.class
+br\padroes\strategy\Geometrica.class
+com\aula09\strategy\Aula09.class
